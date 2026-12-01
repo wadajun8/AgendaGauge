@@ -25,6 +25,13 @@ Google カレンダーと Google Tasks の予定を、デスクトップに常�
 
 ウェブアプリは、自分で決めた合言葉（トークン）が付いていないと何も返しません。ウェブアプリの URL と合言葉はこのリポジトリには入っていません。セットアップの途中で自分で作り、PC の設定フォルダに保存します。
 
+## Rainmeter とは
+
+[Rainmeter](https://www.rainmeter.net/) は、Windows のデスクトップに、時計やメーターなどの小さな部品（スキン）を置ける無料・オープンソースのソフトです。このウィジェットは、Rainmeter のスキンとして動きます。先に Rainmeter を入れておいてください。
+
+- [はじめかた（Getting Started）](https://docs.rainmeter.net/manual/getting-started/)：入れ方と基本の使い方（英語）
+- [公式マニュアル](https://docs.rainmeter.net/)：スキンの書き方（英語）
+
 ## 動く環境
 
 - Windows と [Rainmeter](https://www.rainmeter.net/)
